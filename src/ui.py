@@ -212,15 +212,15 @@ def footer():
     </div>
     <div>
       <h5>Menu</h5>
-      <p><a href="/" target="_top">Beranda</a></p>
-      <p><a href="/prediksi_individu" target="_top">Prediksi</a></p>
-      <p><a href="/prediksi_massal" target="_top">Prediksi Massal</a></p>
-      <p><a href="/eksplorasi" target="_top">Eksplorasi Data</a></p>
+      <p><a href="./" target="_self">Beranda</a></p>
+      <p><a href="prediksi_individu" target="_self">Prediksi</a></p>
+      <p><a href="prediksi_massal" target="_self">Prediksi Massal</a></p>
+      <p><a href="eksplorasi" target="_self">Eksplorasi Data</a></p>
     </div>
     <div>
       <h5>Sistem</h5>
-      <p><a href="/evaluasi" target="_top">Evaluasi Model</a></p>
-      <p><a href="/tentang" target="_top">Metode &amp; Referensi</a></p>
+      <p><a href="evaluasi" target="_self">Evaluasi Model</a></p>
+      <p><a href="tentang" target="_self">Metode &amp; Referensi</a></p>
       <p><a href="https://www.srawungai.com" target="_blank">srawungai.com</a></p>
     </div>
     <div>
