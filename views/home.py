@@ -16,7 +16,7 @@ html(
   <p>Srawung Retention membantu owner UKM retail &amp; F&amp;B memprediksi risiko resign
   karyawan, memahami penyebabnya, dan mengambil tindakan lebih awal.</p>
   <div class="sr-cta-row">
-    <a class="sr-btn sr-btn-primary" href="/prediksi_individu" target="_self">Coba prediksi sekarang →</a>
+    <a class="sr-btn sr-btn-primary" href="/prediksi_individu" target="_top">Coba prediksi sekarang →</a>
     <a class="sr-btn sr-btn-ghost" href="#cara-kerja">Lihat cara kerja</a>
   </div>
 </div>
@@ -109,7 +109,7 @@ links = [
     ("Evaluasi Model", "Perbandingan 4 model, confusion matrix, dan kurva ROC.", "evaluasi"),
     ("Tentang", "Metode, referensi, serta batasan dan etika penggunaan.", "tentang"),
 ]
-cards([("", title, f"{desc}<br><a href='/{path}' target='_self' style='display:inline-block;margin-top:.8rem'>Buka {title.lower()} →</a>")
+cards([("", title, f"{desc}<br><a href='/{path}' target='_top' style='display:inline-block;margin-top:.8rem'>Buka {title.lower()} →</a>")
        for title, desc, path in links], 3)
 
 # ---------------------------------------------------------------------------
@@ -120,7 +120,7 @@ html(
 <div class="sr-cta">
   <h2>Siap menjaga karyawanmu tetap bertahan?</h2>
   <p>Gratis, tanpa daftar akun. Coba dengan contoh karyawan atau data timmu sendiri.</p>
-  <a class="sr-btn" href="/prediksi_individu" target="_self">Mulai prediksi →</a>
+  <a class="sr-btn" href="/prediksi_individu" target="_top">Mulai prediksi →</a>
 </div>
 """
 )

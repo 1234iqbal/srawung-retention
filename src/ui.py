@@ -161,6 +161,9 @@ a.sr-btn-ghost { background: #fff; color: #00718a !important; border: 1px solid 
 /* Hide the "Press Enter to submit form" text that covers the input */
 [data-testid="InputInstructions"] { display: none !important; }
 
+/* Hide Streamlit's toolbar (Fork / GitHub buttons on Streamlit Cloud, and the ⋮ menu) */
+[data-testid="stToolbarActions"], [data-testid="stMainMenu"] { display: none !important; }
+
 /* Full-width footer */
 [data-testid="stMainBlockContainer"] { padding-bottom: 0 !important; }
 .sr-footer {
@@ -209,15 +212,15 @@ def footer():
     </div>
     <div>
       <h5>Menu</h5>
-      <p><a href="/" target="_self">Beranda</a></p>
-      <p><a href="/prediksi_individu" target="_self">Prediksi</a></p>
-      <p><a href="/prediksi_massal" target="_self">Prediksi Massal</a></p>
-      <p><a href="/eksplorasi" target="_self">Eksplorasi Data</a></p>
+      <p><a href="/" target="_top">Beranda</a></p>
+      <p><a href="/prediksi_individu" target="_top">Prediksi</a></p>
+      <p><a href="/prediksi_massal" target="_top">Prediksi Massal</a></p>
+      <p><a href="/eksplorasi" target="_top">Eksplorasi Data</a></p>
     </div>
     <div>
       <h5>Sistem</h5>
-      <p><a href="/evaluasi" target="_self">Evaluasi Model</a></p>
-      <p><a href="/tentang" target="_self">Metode &amp; Referensi</a></p>
+      <p><a href="/evaluasi" target="_top">Evaluasi Model</a></p>
+      <p><a href="/tentang" target="_top">Metode &amp; Referensi</a></p>
       <p><a href="https://www.srawungai.com" target="_blank">srawungai.com</a></p>
     </div>
     <div>
