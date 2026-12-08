@@ -1,0 +1,29 @@
+# Theme matches the Srawung.AI website (srawungai.com):
+# turquoise #00A3BC, dark text #002229, Outfit font, light bluish background.
+[server]
+enableStaticServing = true
+
+[theme]
+base = "light"
+primaryColor = "#00a3bc"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f0f9fb"
+textColor = "#002229"
+linkColor = "#0082a3"
+borderColor = "#d9eef2"
+showWidgetBorder = true
+baseRadius = "0.75rem"
+buttonRadius = "0.5rem"
+font = "Outfit:https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap"
+headingFontWeights = [700, 600, 600]
+metricValueFontWeight = 600
+dataframeHeaderBackgroundColor = "#e6f7fa"
+
+[theme.sidebar]
+backgroundColor = "#f3fbfc"
+secondaryBackgroundColor = "#e6f7fa"
+textColor = "#002229"
+borderColor = "#d9eef2"
+
+[client]
+toolbarMode = "viewer"
