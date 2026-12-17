@@ -106,7 +106,7 @@ steps(STEPS, 4)
 section("JELAJAHI", "Lihat lebih dalam")
 links = [
     ("Eksplorasi Data", "Pola resign berdasarkan lembur, jabatan, gaji, dan lainnya.", "eksplorasi"),
-    ("Evaluasi Model", "Perbandingan 4 model, confusion matrix, dan kurva ROC.", "evaluasi"),
+    ("Evaluasi Model", "Hasil ujian model, perbandingan 4 model, dan faktor paling berpengaruh.", "evaluasi"),
     ("Tentang", "Metode, referensi, serta batasan dan etika penggunaan.", "tentang"),
 ]
 cards([("", title, f"{desc}<br><a href='{path}' target='_self' style='display:inline-block;margin-top:.8rem'>Buka {title.lower()} →</a>")
